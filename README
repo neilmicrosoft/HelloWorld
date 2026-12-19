@@ -1,1 +1,28 @@
-Hello World Example
+# Hello World Example
+
+A small, browser-based demo that displays a greeting and fetches a word-jumble
+game when you click the button.
+
+## Files
+
+- `index.html` — page markup and CDN-loaded jQuery, Rivets.js, Bootstrap, and
+  Popper.js.
+- `script.js` — greeting display and button behavior.
+
+## Run locally
+
+The app has no build step. From the project directory, start a static web server:
+
+```sh
+python3 -m http.server 8000
+```
+
+Then open <http://localhost:8000> in a browser. The page loads its frontend
+libraries from CDNs, so an internet connection is needed.
+
+## Try it
+
+Click **Click Me** to request a game from
+`https://www.neilb.net/wordjumblebackend/api/word/generategame`. The page shows
+the number of rounds returned by the API. The request requires the backend to
+be available and to allow requests from the page's origin.
